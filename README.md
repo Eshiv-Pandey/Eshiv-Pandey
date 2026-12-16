@@ -7,22 +7,12 @@ I build full-stack platforms from scratch and contribute to CNCF cloud-native in
 ### Open Source & Engineering
 
 - **[HAMi](https://github.com/Project-HAMi/HAMi) (CNCF) Member:** 25+ merged PRs across NVIDIA GPU/MIG scheduling, AWS Neuron, and the scheduler extender, plus multi-vendor device backends (Ascend, Hygon, Metax, MThreads).
-- **Reviewed 20+ PRs,** surfacing correctness bugs and edge cases through detailed code analysis.
+- **Reviewed 26 PRs** across Project-HAMi, RUXAILAB, and SugarLabs, surfacing correctness bugs and edge cases through detailed code analysis.
 - **[SugarLabs](https://github.com/sugarlabs/musicblocks) :** 11 merged PRs across bug fixes and enhancements
 - **[Webpack](https://github.com/webpack/webpack) :** 8 merged PRs across optimization, bug and cache fixes
 - **[RUXAILAB](https://github.com/ruxailab/RUXAILAB) :** 6 merged PRs across heuristic evaluation, analytics, and card-sorting bug fixes
 - **Founding Engineer** at Venturelync, building the platform and Lync Terminal from scratch (Next.js, Supabase, FastAPI), integrating Razorpay, HubSpot, Zoho Books, and GitHub.
 - **KeyV DB:** ACID-compliant embedded key-value database in C++17 with B+Tree indexing, WAL, ARIES-style crash recovery, and 2PL.
-
-### PRs by Organization
-
-| Organization | Total PRs | Merged | Open | Closed (unmerged) | Repositories |
-| --- | ---: | ---: | ---: | ---: | --- |
-| [Project-HAMi](https://github.com/Project-HAMi) | 26 | 25 | 0 | 1 | HAMi (16), volcano-vgpu-device-plugin (4), HAMi-core (3), website (2), amd-device-plugin (1) |
-| [sugarlabs](https://github.com/sugarlabs) | 15 | 11 | 2 | 2 | musicblocks (15) |
-| [webpack](https://github.com/webpack) | 10 | 8 | 0 | 2 | webpack (10) |
-| [ruxailab](https://github.com/ruxailab) | 8 | 6 | 2 | 0 | RUXAILAB (8) |
-| **Total** | **59** | **50** | **4** | **5** | |
 
 ### Achievements
 
